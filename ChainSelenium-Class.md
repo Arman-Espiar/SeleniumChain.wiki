@@ -1,0 +1,1 @@
+ChainSelenium.cs is the main class. The class provides a chain of command for us.
