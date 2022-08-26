@@ -1,3 +1,5 @@
+WebDriver classes and methods:
+
 BrowserNavigationBuilder.cs
 * Goto
 * RefreshUrl
